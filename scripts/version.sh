@@ -64,7 +64,7 @@ fi
 
 VERSION_ROOT="v0.15.4"
 
-VERSION_HELM_JOB="v0.14.0-build20261106"
+VERSION_HELM_JOB="v0.14.2-build20261207"
 
 DEPENDENCIES_URL="https://raw.githubusercontent.com/kubernetes/kubernetes/${VERSION_K8S}/build/dependencies.yaml"
 VERSION_GOLANG="go"$(curl -sL "${DEPENDENCIES_URL}" | yq e '.dependencies[] | select(.name == "golang: upstream version").version' -)
